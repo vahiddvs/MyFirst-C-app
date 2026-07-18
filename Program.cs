@@ -1,6 +1,6 @@
 ﻿int patientAge = 30 ;
 string parientName = "Vahid seidi";
-double bodyTemperature = 38;
+double bodyTemperature = 40;
 bool isDischarged = false;
 bool hasInsurance = true;
 
