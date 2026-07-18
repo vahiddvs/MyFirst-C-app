@@ -1,0 +1,14 @@
+/Users/vahid_vs/C#/MyFirstApp/bin/Debug/net8.0/MyFirstApp
+/Users/vahid_vs/C#/MyFirstApp/bin/Debug/net8.0/MyFirstApp.deps.json
+/Users/vahid_vs/C#/MyFirstApp/bin/Debug/net8.0/MyFirstApp.runtimeconfig.json
+/Users/vahid_vs/C#/MyFirstApp/bin/Debug/net8.0/MyFirstApp.dll
+/Users/vahid_vs/C#/MyFirstApp/bin/Debug/net8.0/MyFirstApp.pdb
+/Users/vahid_vs/C#/MyFirstApp/obj/Debug/net8.0/MyFirstApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vahid_vs/C#/MyFirstApp/obj/Debug/net8.0/MyFirstApp.AssemblyInfoInputs.cache
+/Users/vahid_vs/C#/MyFirstApp/obj/Debug/net8.0/MyFirstApp.AssemblyInfo.cs
+/Users/vahid_vs/C#/MyFirstApp/obj/Debug/net8.0/MyFirstApp.csproj.CoreCompileInputs.cache
+/Users/vahid_vs/C#/MyFirstApp/obj/Debug/net8.0/MyFirstApp.dll
+/Users/vahid_vs/C#/MyFirstApp/obj/Debug/net8.0/refint/MyFirstApp.dll
+/Users/vahid_vs/C#/MyFirstApp/obj/Debug/net8.0/MyFirstApp.pdb
+/Users/vahid_vs/C#/MyFirstApp/obj/Debug/net8.0/MyFirstApp.genruntimeconfig.cache
+/Users/vahid_vs/C#/MyFirstApp/obj/Debug/net8.0/ref/MyFirstApp.dll
